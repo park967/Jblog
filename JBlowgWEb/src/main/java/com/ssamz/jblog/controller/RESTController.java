@@ -34,7 +34,7 @@ public class RESTController {
 	}
 
 	
-	@GetMapping("/html2")
+	@GetMapping("/html3")
 	public String html() {
 		System.out.println("HTML 파일이 요청됨");
 		//return "redirect:hello.html";
